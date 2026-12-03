@@ -80,6 +80,11 @@
   .fgrid.c2 .ph img,.fgrid.c3 .ph img{aspect-ratio:3/4;object-fit:cover}
   @media(max-width:640px){.fgrid.c2,.fgrid.c3{grid-template-columns:1fr}}
 
+  /* two photos of different shapes side by side at equal height, uncropped:
+     column widths are proportional to each image's aspect ratio (3:4 and 1800:1732) */
+  .fpair{display:grid;grid-template-columns:.75fr 1.0393fr;gap:24px;margin:38px 0;align-items:start}
+  .fpair .figure{margin:0}
+  @media(max-width:640px){.fpair{grid-template-columns:1fr}}
   /* status flag for the unfinished piece */
   .wip{display:inline-flex;align-items:center;gap:9px;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent2);border:1px solid var(--line-strong);border-radius:100px;padding:6px 14px;margin-bottom:22px}
   .wip::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent2);flex-shrink:0}
@@ -158,17 +163,13 @@
       <figure class="figure"><div class="ph"><img loading="lazy" decoding="async" src="../images/projects/marquetry/web/gp-02-progress.jpg" alt="More veneer pieces filled in across the guinea pig, held with blue tape"></div><figcaption class="figcap">Filling in the body</figcaption></figure>
       <figure class="figure"><div class="ph"><img loading="lazy" decoding="async" src="../images/projects/marquetry/web/gp-03-nearly.jpg" alt="The guinea pig nearly complete in veneer"></div><figcaption class="figcap">Nearly closed up</figcaption></figure>
     </div>
-    <figure class="figure" style="max-width:560px">
-      <div class="ph"><img loading="lazy" decoding="async" src="../images/projects/marquetry/web/gp-04-substrate.jpg" alt="The assembled guinea pig laid out on the pale substrate panel, taped in position, with a craft knife beside it"></div>
-      <figcaption class="figcap">Laid out on the panel it will be glued to</figcaption>
-    </figure>
     <div class="prose">
-      <p>The first time I glued it to the panel, it peeled up and warped. So I changed the method: glue the outline down first, then set the individual pieces inside it one at a time.</p>
+      <p>The first time I glued it to the panel, it peeled up and warped, and I had to start over from scratch. The second time I changed the method: glue the outline down first, then set the individual pieces inside it one at a time.</p>
     </div>
-    <figure class="figure" style="max-width:720px">
-      <div class="ph"><img loading="lazy" decoding="async" src="../images/projects/marquetry/web/gp-05-finished.jpg" alt="The finished guinea pig marquetry on a pale wood panel, made of dozens of veneer pieces in browns, tans, greys and near black"></div>
-      <figcaption class="figcap">Finished</figcaption>
-    </figure>
+    <div class="fpair">
+      <figure class="figure"><div class="ph"><img loading="lazy" decoding="async" src="../images/projects/marquetry/web/gp-04-substrate.jpg" alt="The assembled guinea pig laid out on the pale substrate panel, taped in position, with a craft knife beside it"></div><figcaption class="figcap">Laid out on the panel it will be glued to</figcaption></figure>
+      <figure class="figure"><div class="ph"><img loading="lazy" decoding="async" src="../images/projects/marquetry/web/gp-05-finished.jpg" alt="The finished guinea pig marquetry on a pale wood panel, made of dozens of veneer pieces in browns, tans, greys and near black"></div><figcaption class="figcap">Finished</figcaption></figure>
+    </div>
   </section>
 
   <div class="pnav"><a href="nightstand.html">← Nightstand</a><a href="../index.html#work">All work →</a></div>
